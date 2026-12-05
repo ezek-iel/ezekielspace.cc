@@ -39,11 +39,16 @@ import meta from "../meta.json";
     }
 
     .navlist {
+    	padding: 0;
         display: flex;
-        gap: 2rem;
+        gap: 1rem;
         justify-content: center;
 
         font-size: 1.25rem;
+
+        @media (width > 1024px) {
+        	gap: 2rem;
+        }
 
         li > a {
             display: inline-flex;

@@ -7,5 +7,10 @@
     "bluesky": "https://bsky.app/profile/ezekielspace.cc",
     "youtube": "https://youtube.com/@square-spheres",
     "email": "ezekielakinfenwa98@gmail.com"
+  },
+  "reading": {
+  	"book-name": "Brave New World",
+  	"book-author": "Aldous Huxley",
+  	"book-link": "https://www.goodreads.com/book/show/5129"
   }
 }
