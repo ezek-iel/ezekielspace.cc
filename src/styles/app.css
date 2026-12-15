@@ -86,3 +86,7 @@ section.footnotes {
 hr {
     color: #646464;
 }
+
+.footnote-highlight {
+    background-color: #d9002f80;
+}
